@@ -1,0 +1,12 @@
+{
+  "name": "subspec",
+  "owner": { "name": "achyyutam" },
+  "description": "subspec: Claude Code subagents pinned to specific Claude model versions.",
+  "plugins": [
+    {
+      "name": "subspec",
+      "source": "./",
+      "description": "Spawn subagents pinned to a specific Claude model version, not just the latest alias."
+    }
+  ]
+}

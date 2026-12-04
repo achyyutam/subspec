@@ -1,0 +1,22 @@
+{
+  "$comment": "Source of truth for the pinned subagents. Edit this, then run `node scripts/generate-agents.mjs`. Only list models that are currently served (not retired). `efforts` = levels Claude Code supports for the model ([] = no effort support). `defaultEffort` = the model's own default (informational). Optional `effort` = pin a default effort in the agent's frontmatter; the parent can still override it per call.",
+  "models": [
+    { "agent": "fable-5-2",  "id": "claude-fable-5-2",  "label": "Claude Fable 5.2",  "family": "fable",  "latest": true, "efforts": ["low", "medium", "high", "xhigh", "max"], "defaultEffort": "medium" },
+    { "agent": "fable-5-1",  "id": "claude-fable-5-1",  "label": "Claude Fable 5.1",  "family": "fable",  "efforts": ["low", "medium", "high", "xhigh", "max"], "defaultEffort": "high" },
+    { "agent": "fable-5",    "id": "claude-fable-5",    "label": "Claude Fable 5",    "family": "fable",  "efforts": ["low", "medium", "high", "xhigh", "max"], "defaultEffort": "high" },
+
+    { "agent": "opus-5-5",   "id": "claude-opus-5-5",   "label": "Claude Opus 5.5",   "family": "opus",   "latest": true, "efforts": ["low", "medium", "high", "xhigh", "max"], "defaultEffort": "medium" },
+    { "agent": "opus-5",     "id": "claude-opus-5",     "label": "Claude Opus 5",     "family": "opus",   "efforts": ["low", "medium", "high", "xhigh", "max"], "defaultEffort": "high" },
+    { "agent": "opus-4-8",   "id": "claude-opus-4-8",   "label": "Claude Opus 4.8",   "family": "opus",   "efforts": ["low", "medium", "high", "xhigh", "max"], "defaultEffort": "high" },
+    { "agent": "opus-4-7",   "id": "claude-opus-4-7",   "label": "Claude Opus 4.7",   "family": "opus",   "efforts": ["low", "medium", "high", "xhigh", "max"], "defaultEffort": "xhigh" },
+    { "agent": "opus-4-6",   "id": "claude-opus-4-6",   "label": "Claude Opus 4.6",   "family": "opus",   "efforts": ["low", "medium", "high", "max"], "defaultEffort": "high" },
+    { "agent": "opus-4-5",   "id": "claude-opus-4-5",   "label": "Claude Opus 4.5",   "family": "opus",   "efforts": [], "note": "Deprecated; retires 2027-01-22." },
+
+    { "agent": "sonnet-5-5", "id": "claude-sonnet-5-5", "label": "Claude Sonnet 5.5", "family": "sonnet", "latest": true, "efforts": ["low", "medium", "high", "xhigh", "max"], "defaultEffort": "medium" },
+    { "agent": "sonnet-5",   "id": "claude-sonnet-5",   "label": "Claude Sonnet 5",   "family": "sonnet", "efforts": ["low", "medium", "high", "xhigh", "max"], "defaultEffort": "high" },
+    { "agent": "sonnet-4-6", "id": "claude-sonnet-4-6", "label": "Claude Sonnet 4.6", "family": "sonnet", "efforts": ["low", "medium", "high", "max"], "defaultEffort": "high" },
+
+    { "agent": "haiku-5-5",  "id": "claude-haiku-5-5",  "label": "Claude Haiku 5.5",  "family": "haiku",  "latest": true, "efforts": ["low", "medium", "high", "xhigh", "max"], "defaultEffort": "medium" },
+    { "agent": "haiku-4-5",  "id": "claude-haiku-4-5",  "label": "Claude Haiku 4.5",  "family": "haiku",  "efforts": [] }
+  ]
+}

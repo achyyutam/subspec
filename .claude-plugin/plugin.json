@@ -1,0 +1,24 @@
+{
+  "name": "subspec",
+  "version": "0.2.0",
+  "description": "Spawn subagents pinned to a specific Claude model version (e.g. Opus 4.8, Sonnet 5, Fable 5.1) at the effort level you choose, not just the latest alias.",
+  "author": { "name": "achyyutam" },
+  "license": "MIT",
+  "keywords": ["subagents", "models", "model-pinning", "effort", "agents"],
+  "userConfig": {
+    "custom_models": {
+      "type": "string",
+      "multiple": true,
+      "title": "Custom models",
+      "description": "Extra models for the subspec:custom-1 to custom-5 subagents, in order. Format: \"Label=model-id\" or just \"model-id\". E.g. \"Opus 6=claude-opus-6\".",
+      "default": []
+    },
+    "model_overrides": {
+      "type": "string",
+      "multiple": true,
+      "title": "Model ID overrides",
+      "description": "Remap a shipped subspec agent to another model ID, e.g. for Bedrock or Vertex. Format: \"agent=model-id\", e.g. \"opus-4-8=us.anthropic.claude-opus-4-8-v1\".",
+      "default": []
+    }
+  }
+}
